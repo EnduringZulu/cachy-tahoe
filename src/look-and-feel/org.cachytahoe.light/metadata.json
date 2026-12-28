@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "CachyTahoe Contributors"
+            }
+        ],
+        "Category": "",
+        "Description": "CachyTahoe Light — macOS-inspired, CachyOS/Arch-branded global theme for KDE Plasma 6 (unofficial, not affiliated with Apple)",
+        "Id": "org.cachytahoe.light",
+        "License": "GPL-3.0-or-later",
+        "Name": "CachyTahoe Light",
+        "Version": "0.1.0",
+        "Website": ""
+    }
+}

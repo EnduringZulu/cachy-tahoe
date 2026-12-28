@@ -1,0 +1,7 @@
+# scratch / generated previews
+previews/desktop-*.png
+out/
+*.tmp
+*.bak
+.DS_Store
+__pycache__/
